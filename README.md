@@ -12,6 +12,14 @@ You can configure [LLM model](https://docs.llamaindex.ai/en/stable/module_guides
 
 Please setup their API keys in the `src/.env` file.
 
+For Gemini models, use:
+
+```bash
+GOOGLE_API_KEY=your_google_api_key
+MODEL=gemini-2.5-flash
+EMBEDDING_MODEL=gemini-embedding-001
+```
+
 ## Installation
 
 Both the SDK and the CLI are part of the LlamaDeploy Python package. To install, just run:

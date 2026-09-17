@@ -3,3 +3,8 @@ storage
 .env
 output
 .ui/
+
+# Local development files
+.idea/
+.DS_Store
+.venv/
